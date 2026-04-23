@@ -1,0 +1,168 @@
+:root {
+  color-scheme: dark;
+  background: #020617;
+  color: #f4f7ff;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: radial-gradient(circle at top, rgba(15, 34, 86, 0.4), transparent 25%),
+    radial-gradient(circle at bottom right, rgba(14, 92, 249, 0.16), transparent 24%),
+    #020617;
+}
+
+button {
+  font: inherit;
+}
+
+.page-shell {
+  width: min(1200px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 40px 0 80px;
+}
+
+.hero {
+  display: grid;
+  gap: 24px;
+  align-items: start;
+  margin-bottom: 40px;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: #8da0ff;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.8rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 4vw, 4.25rem);
+  line-height: 1.02;
+}
+
+.description {
+  max-width: 720px;
+  font-size: 1.05rem;
+  color: #c6cbe3;
+  line-height: 1.8;
+}
+
+.controls-card {
+  padding: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(10, 18, 41, 0.88);
+  border-radius: 24px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.18);
+}
+
+.record-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 18px 24px;
+  border: none;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #6f97ff, #31c2ff);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.record-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.record-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.field-group {
+  margin-bottom: 18px;
+}
+
+.field-group label {
+  display: block;
+  margin-bottom: 10px;
+  color: #b8c4ff;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.field-group textarea {
+  width: 100%;
+  min-height: 86px;
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(12, 21, 38, 0.95);
+  color: #edf0ff;
+  resize: vertical;
+  font: inherit;
+}
+
+.field-group textarea::placeholder {
+  color: rgba(235, 240, 255, 0.55);
+}
+
+.hint,
+.status,
+.error {
+  margin: 16px 0 0;
+  line-height: 1.6;
+}
+
+.error {
+  color: #ff7b7b;
+}
+
+.output-grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+
+.output-card {
+  padding: 24px;
+  border-radius: 24px;
+  background: rgba(8, 15, 28, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  min-height: 260px;
+}
+
+.output-card h2 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  font-size: 1.15rem;
+}
+
+pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: #e6ebff;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+  font-size: 0.98rem;
+  line-height: 1.75;
+}
+
+@media (min-width: 900px) {
+  .hero {
+    grid-template-columns: 1.4fr 0.9fr;
+  }
+}
